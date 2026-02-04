@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap");
+
+.mainContainer{
+  height: auto;
+  width: 100vw;
+ 
+}
+.bannerContainer {
+  height: 70vh;
+  width: 100%;
+  background: url("/images/Banner.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  font-family: "Bricolage Grotesque", sans-serif;
+  margin: auto;
+}
+
+.bannerContainer .btn {
+  all: unset;
+  position: relative;
+  top: 50vh;
+  background-color: #f95f0c;
+  padding-inline: 20px;
+  padding-block: 13px;
+  color: whitesmoke;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: auto;
+  cursor: pointer;
+}
+
+.serviceContainer{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    width: 80%;
+    text-align: center;
+    margin-top: 2rem;
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+.serviceContainer .serviceIntro{
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  margin: auto;
+  gap: 10px;
+}
+
+.cardContainer{
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+
+.explore img{
+  height: 200px;
+  width: 200px;
+} 
+
+.exploreSection{
+     display: flex;
+    flex-direction: column;
+    margin: auto;
+    width: 63vw;
+    margin-top: 2rem;
+    margin-bottom: 2rem; 
+    cursor: pointer;
+    height: max-content;
+}
+.exploreSection h1{
+  font-size: 1.8rem;
+  color: #020617;
+}
+.explorecards{
+      display: flex;
+      width: 100%;
+      height: max-content;
+      margin: auto;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      -ms-overflow-style: none;
+      scrollbar-width: none;  
+      padding-block:20px ;  
+}
+.exploreCard_wrapper::-webkit-scrollbar {
+    display: none; 
+}
+.group{
+      display: flex;
+      gap: 1rem;
+      animation: spin 40s infinite linear;
+}
+
+@keyframes spin {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100%); }
+}

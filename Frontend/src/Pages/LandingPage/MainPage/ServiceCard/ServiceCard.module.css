@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+.card{
+    width: 300px;
+    background-color: #f5f5f5;
+    padding: 20px;
+    height: auto;
+    border-radius: 4px;
+    text-align: left;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* subtle shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  background-color: #FFF;
+}
+.card p{
+    line-height: 1.3rem;
+}
+.card .iconContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #C38D0B;
+    height: 50px;
+    width: 50px;
+    font-size: 1.2rem;
+    border-radius: 50%;
+    color: rgb(255, 255, 255,0.6);
+    margin-bottom: 1rem;
+}
+
+.card p{
+    color: #808081;
+    font-size: 0.8rem;
+   
+}
+.card h1{
+    font-family:'Times New Roman', Times, serif;
+    font-size: larger;
+    font-weight: 100;
+    margin-bottom: 10px;
+
+}

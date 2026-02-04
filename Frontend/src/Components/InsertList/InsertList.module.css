@@ -1,0 +1,8 @@
+.hotelList{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    overflow-x: auto;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
